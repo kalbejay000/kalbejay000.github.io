@@ -14,7 +14,7 @@
   "GitHub": "https://www.github.com/kalbejay000"
 },
 "Experience": {
-  "ExperienceText": "Use this area to explain how you got to where you are and what you are currently doing now.<br><br>This is a good spot to talk yourself up.",
+  "ExperienceText": "As of October 10th, 2026, I have received the SOLIDWORKS Electrical Design Associate (CSWA-E) Certificate",
   "School": "Seattle Pacific University",
   "Major": "Electrical Engineering",
   "Graduation": "June 2027",
@@ -28,7 +28,7 @@
 },
 "Project1": {
     "Title": "Gravity Lamp",
-    "Desc": "The Gravity Lamp is a project I made with three other engineering students for my Junior Design class at SPU. The goal was to create a portable light that could be recharged by converting gravitational energy into electricity. I was in charge of developing the Power Generation and Storage subsystem (See More Slide 1) and the Lighting subsystem. This involved sourcing and testing our generator under a simulated load to find the optimal RPM the generator needs to spin at to produce the required voltage and amperage to charge our chosen battery (See More Slide 2). As for the Lighting subsystem, I designed a lighting circuit that would produce at least 400 lumens of light when powered along with our other electrical components (See More Slide 3).<br><br>Here is a link to a video going over the full project: https://youtu.be/6dhxcbBb5b4?si=gkZMMuPDTXkZDUjW.",
+    "Desc": "The Gravity Lamp is a project I made with three other engineering students for my Junior Design class at SPU. The goal was to create a portable light that could be recharged by converting gravitational energy into electricity. I was in charge of developing the Power Generation and Storage subsystem (See More Slide 1) and the Lighting subsystem. This involved sourcing and testing our generator under a simulated load to find the optimal RPM the generator needs to spin at to produce the required voltage and amperage to charge our chosen battery (See More Slide 2). As for the Lighting subsystem, I designed a lighting circuit that would produce at least 400 lumens of light when powered along with our other electrical components (See More Slide 3).<br><br>Here is a link to a video going over the full project: https://youtu.be/6dhxcbBb5b4.",
     "GitHubRepo": "",
     "MainImage": "Gravity Lamp Project Main.png",
     "DetailImages": ["PowerGenStorSub.jpg","Screenshot 2026-11-09 185854.png","LightCircuit.jpg"]
@@ -51,7 +51,7 @@
     "Title": "Firefighting Autonomous Robot",
     "Desc": "An autonomous robot equipped with tracks, a thermal-detection sensor, a water tank(bottle), and a pump. It will navigate a predefined map, avoid obstacles, detect the exact location of the fire, and use its nozzle to spray water at the fire.<br><br>I am responsible for designing the thermal detection system that is used to locate and target any fires the robot encounters.",
     "GitHubRepo": "",
-    "MainImage": "Screenshot 2026-12-10 211001",
-    "DetailImages": ["Screenshot 2026-10-26 202538"]
+    "MainImage": "Screenshot 2026-12-10 211001.png",
+    "DetailImages": ["Screenshot 2026-10-26 202538.png"]
   }
 }
