@@ -48,8 +48,8 @@
     "DetailImages": ["PeakDetectLTspice.png", "PeakDetectFRA.png", "PeakDetectComp1.png", "PeakDetectComparatorComp.jpg"]
   },
   "Project4": {
-    "Title": "",
-    "Desc": "",
+    "Title": "Firefighting Autonomous Robot",
+    "Desc": "An autonomous robot equipped with tracks, a thermal-detection sensor, a water tank(bottle), and a pump. It will navigate a predefined map, avoid obstacles, detect the exact location of the fire, and use its nozzle to spray water at the fire.<br><br>I am responsible for designing the thermal detection system that is used to locate and target any fires the robot encounters.",
     "GitHubRepo": "",
     "MainImage": "",
     "DetailImages": []
